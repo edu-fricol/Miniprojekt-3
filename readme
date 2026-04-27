@@ -1,0 +1,2 @@
+27/4-26
+Gjort klart grunderna, har utmaningarna kvar. Lade till .strip() för att användaren ska kunna skriva färgerna utan att det kraschar/blir fel om det finns mellanslag eller liknande. Jag ändrade också turtles form till en sköldpadda istället för en vanlig pekpil. Gjort utmaningen för stjärnan.
