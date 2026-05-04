@@ -1,2 +1,8 @@
 27/4-26
 Gjort klart grunderna, har utmaningarna kvar. Lade till .strip() för att användaren ska kunna skriva färgerna utan att det kraschar/blir fel om det finns mellanslag eller liknande. Jag ändrade också turtles form till en sköldpadda istället för en vanlig pekpil. Gjort utmaningen för stjärnan.
+
+30/4-26
+Lagt till slumpfärg med en färglista och random.choice(). Gjort så att alla figurer kan ritas med fyllnad (begin_fill() och end_fill()). Lagt till parameter fyllnad i alla ritfunktioner, har också förbättrat menylogiken så att fyllnadsfrågan bara ställs när det behövs.
+Implementerat polygon‑funktionen (rita_polygon) och lagt till menyval för den och lagt till ett menyval för att rensa skärmen med t.clear() och t.home()
+Gjort den animerade blomman med paus och rörelser för varje kronblad.
+Fixat buggar där turtlen roterade fel eller ritade på fel plats när man valde animerad blomma, även testat alla funktioner så att inget kraschar.
